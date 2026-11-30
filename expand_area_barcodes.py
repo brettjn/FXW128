@@ -28,7 +28,7 @@ def fix_checksums(text):
 
 def main():
     if len(sys.argv) < 2:
-        print("Usage: python repeat_html.py <filename.html>", file=sys.stderr)
+        print("Usage: python expand_area_barcodes.py <filename.html>", file=sys.stderr)
         sys.exit(1)
 
     filepath = sys.argv[1]
